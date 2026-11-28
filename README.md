@@ -16,3 +16,11 @@ The tool will ask where is the directory which contain your XWA vanilla (unmodif
 # Download
 
 [XwaInstallerManager.zip](https://github.com/JeremyAnsel/XwaInstallerManager/raw/main/zip/XwaInstallerManager.zip)
+
+# WIP versions
+
+## Linux
+[XwaInstallerManager-linux-x64.zip](https://github.com/JeremyAnsel/XwaInstallerManager/raw/main/zip/wip/XwaInstallerManager-linux-x64.zip)
+
+## Mac
+[XwaInstallerManager-osx-arm64.zip](https://github.com/JeremyAnsel/XwaInstallerManager/raw/main/zip/wip/XwaInstallerManager-osx-arm64.zip)
